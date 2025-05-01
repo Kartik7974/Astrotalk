@@ -48,7 +48,8 @@ end
 group :development do
   # Use console on exceptions pages [https://github.com/rails/web-console]
   gem "web-console"
-
+  gem "activeadmin"
+  gem "devise"
   # Highlight the fine-grained location where an error occurred [https://github.com/ruby/error_highlight]
   gem "error_highlight", ">= 0.4.0", platforms: [ :ruby ]
 end
@@ -58,3 +59,12 @@ group :test do
   gem "capybara"
   gem "selenium-webdriver"
 end
+
+gem 'redis'
+gem 'byebug'
+gem 'dotenv-rails'
+gem 'sass-rails', '>= 6'
+gem "sassc"
+gem 'sass', '>= 1.32.0'
+gem "activeadmin_quill_editor"
+gem 'arctic_admin'

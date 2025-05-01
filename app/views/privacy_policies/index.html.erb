@@ -1,0 +1,9 @@
+<h1>Privacy Policies</h1>
+
+<ul>
+  <% @privacy_policies.each do |policy| %>
+    <li>
+      <%= link_to policy.title, privacy_policy_path(policy) %>
+    </li>
+  <% end %>
+</ul>
